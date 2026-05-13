@@ -1,0 +1,101 @@
+# Vivado project files
+*.xpr
+*.xsa
+*.bit
+*.bin
+*.mcs
+*.ltx
+*.log
+*.jou
+*.str
+*.pb
+*.hwdef
+*.rpt
+*.dcp
+*.xml
+*.html
+*.js
+*.css
+*.png
+*.svg
+vivado_*.backup.jou
+vivado_*.backup.log
+
+# Vivado generated directories
+.Xil/
+.cache/
+.hbs/
+.ip_user_files/
+.srcs/
+impl_1/
+synth_1/
+out/
+runs/
+*.runs/
+*.ip_user_files/
+*.sim/
+*.hw/
+*.os/
+*.gen/
+NA/
+
+# Simulation artifacts
+sim_mac
+sim_conv
+sim_pool
+sim_top
+*.vcd
+*.fst
+*.lxt
+*.ghw
+dump.vcd
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+.eggs/
+pip-*.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model / weight artifacts
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.npy
+*.npz
+*.h5
+*.hdf5
+weights/
+checkpoints/
+
+# ARM driver / build artifacts
+*.o
+*.so
+*.elf
+*.axf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+*.bak
+*.tmp
